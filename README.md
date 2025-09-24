@@ -117,14 +117,14 @@ If you’d like to contribute, feel free to open an **issue** or **pull request*
 
 ## 🙋 About Me
 
-Hi, I'm **Chirag Choudhary** — a B.Tech Civil Engineering student at IIT Guwahati, passionate about data analytics, machine learning, and solving real-world problems through data-driven insights.  
+Hi, I'm **Krutik Yograj Kukde** — a B.Tech Civil Engineering student at IIT Guwahati, passionate about Product Management, data analytics, machine learning*, and solving real-world problems through data-driven insights.  
 
 This project demonstrates my SQL skills and interest in **health & fitness analytics**.
 
-- 🌍 From: Rajasthan, India  
+- 🌍 From: Maharastra, India  
 - 🎓 4th-year student, IIT Guwahati  
-- 💼 Career interests: **SDE, Data Science, Data Analytics, AI/ML, and FinTech**
-- 📫 Connect with me: [LinkedIn](https://www.linkedin.com/in/chirag-choudhary-64a420265/)
+- 💼 Career interests: **Product Management & Data Analytics**
+- 📫 Connect with me: [LinkedIn](https://www.linkedin.com/in/krutik-kukde-383390281/)
 
 ---
 
